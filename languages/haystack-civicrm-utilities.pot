@@ -1,43 +1,43 @@
-# Copyright (C) 2024 Christian Wach
-# This file is distributed under the same license as the Haystack CiviCRM Utilities plugin.
+# Copyright (C) 2026 Christian Wach
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Haystack CiviCRM Utilities 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/haystack-civicrm-utilities\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-12-04T12:20:53+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.11.0\n"
+"POT-Creation-Date: 2026-12-17T18:30:08+00:00\n"
+"Project-Id-Version: Haystack CiviCRM Utilities 1.0.1a\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/haystack-civicrm-utilities\n"
 "X-Domain: haystack-civicrm-utilities\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: haystack-civicrm-utilities.php
-#: includes/admin/class-admin-page-settings.php:113
-#: includes/admin/class-admin-page-settings.php:117
+#: haystack-civicrm-utilities.php:5
+#: includes/admin/class-admin-page-settings.php:95
+#: includes/admin/class-admin-page-settings.php:99
 msgid "Haystack CiviCRM Utilities"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: haystack-civicrm-utilities.php
+#: haystack-civicrm-utilities.php:7
 msgid "https://github.com/christianwach/haystack-civicrm-utilities"
 msgstr ""
 
 #. Description of the plugin
-#: haystack-civicrm-utilities.php
+#: haystack-civicrm-utilities.php:6
 msgid "Provides additional utilities for working with CiviCRM."
 msgstr ""
 
 #. Author of the plugin
-#: haystack-civicrm-utilities.php
+#: haystack-civicrm-utilities.php:10
 msgid "Christian Wach"
 msgstr ""
 
 #. Author URI of the plugin
-#: haystack-civicrm-utilities.php
+#: haystack-civicrm-utilities.php:11
 msgid "https://haystack.co.uk"
 msgstr ""
 
@@ -73,7 +73,7 @@ msgid "Yes"
 msgstr ""
 
 #: assets/templates/wordpress/settings/metaboxes/metabox-settings-ui-menu.php:24
-msgid "Allow Users who can administer CiviCRM to replace links in the CiviCRM Admin Utilities Shortcuts Menu with ones more useful for developers."
+msgid "Allow Users who can administer CiviCRM to replace links in the CiviCRM Admin Utilities Shortcuts Menu with ones more useful for developers. When this option is selected, Users will find the option to modify the Shortcuts Menu on their Profile screen."
 msgstr ""
 
 #: assets/templates/wordpress/settings/pages/page-settings.php:24
@@ -84,16 +84,16 @@ msgstr ""
 msgid "Replace links in the CiviCRM Admin Utilities Shortcuts Menu with ones more useful for developers."
 msgstr ""
 
-#: includes/admin/class-admin-page-settings.php:114
+#: includes/admin/class-admin-page-settings.php:96
 msgid "Settings for Haystack CiviCRM Utilities"
 msgstr ""
 
-#: includes/admin/class-admin-page-settings.php:115
-#: includes/admin/class-admin-page-settings.php:118
+#: includes/admin/class-admin-page-settings.php:97
+#: includes/admin/class-admin-page-settings.php:100
 msgid "Settings"
 msgstr ""
 
-#: includes/admin/class-admin-page-settings.php:116
+#: includes/admin/class-admin-page-settings.php:98
 msgid "Haystack Utilities"
 msgstr ""
 
@@ -158,6 +158,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-activities.php:154
+#, php-format
 msgid "Activity updated. <a href=\"%s\">View Activity</a>"
 msgstr ""
 
@@ -193,11 +194,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-activities.php:170
+#, php-format
 msgid "Activity restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-activities.php:181
+#, php-format
 msgid "Activity published. <a href=\"%s\">View Activity</a>"
 msgstr ""
 
@@ -207,11 +210,13 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-activities.php:191
+#, php-format
 msgid "Activity submitted. <a target=\"_blank\" href=\"%s\">Preview Activity</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-activities.php:198
+#, php-format
 msgid "Activity scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Activity</a>"
 msgstr ""
 
@@ -231,6 +236,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-activities.php:207
+#, php-format
 msgid "Activity draft updated. <a target=\"_blank\" href=\"%s\">Preview Activity</a>"
 msgstr ""
 
@@ -292,6 +298,7 @@ msgstr ""
 #: includes/cpt/class-cpt-base.php:227
 #: includes/cpt/class-cpt-base.php:299
 #: includes/cpt/class-cpt-base.php:346
+#, php-format
 msgid "Show All %s"
 msgstr ""
 
@@ -343,6 +350,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-employees.php:154
+#, php-format
 msgid "Employee updated. <a href=\"%s\">View Employee</a>"
 msgstr ""
 
@@ -352,11 +360,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-employees.php:170
+#, php-format
 msgid "Employee restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-employees.php:181
+#, php-format
 msgid "Employee published. <a href=\"%s\">View Employee</a>"
 msgstr ""
 
@@ -366,16 +376,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-employees.php:191
+#, php-format
 msgid "Employee submitted. <a target=\"_blank\" href=\"%s\">Preview Employee</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-employees.php:198
+#, php-format
 msgid "Employee scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Employee</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-employees.php:207
+#, php-format
 msgid "Employee draft updated. <a target=\"_blank\" href=\"%s\">Preview Employee</a>"
 msgstr ""
 
@@ -481,6 +494,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-households.php:154
+#, php-format
 msgid "Household updated. <a href=\"%s\">View Household</a>"
 msgstr ""
 
@@ -490,11 +504,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-households.php:170
+#, php-format
 msgid "Household restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-households.php:181
+#, php-format
 msgid "Household published. <a href=\"%s\">View Household</a>"
 msgstr ""
 
@@ -504,16 +520,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-households.php:191
+#, php-format
 msgid "Household submitted. <a target=\"_blank\" href=\"%s\">Preview Household</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-households.php:198
+#, php-format
 msgid "Household scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Household</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-households.php:207
+#, php-format
 msgid "Household draft updated. <a target=\"_blank\" href=\"%s\">Preview Household</a>"
 msgstr ""
 
@@ -659,6 +678,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-organisations.php:170
+#, php-format
 msgid "Organisation updated. <a href=\"%s\">View Organisation</a>"
 msgstr ""
 
@@ -668,11 +688,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-organisations.php:186
+#, php-format
 msgid "Organisation restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-organisations.php:197
+#, php-format
 msgid "Organisation published. <a href=\"%s\">View Organisation</a>"
 msgstr ""
 
@@ -682,16 +704,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-organisations.php:207
+#, php-format
 msgid "Organisation submitted. <a target=\"_blank\" href=\"%s\">Preview Organisation</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-organisations.php:214
+#, php-format
 msgid "Organisation scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Organisation</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-organisations.php:223
+#, php-format
 msgid "Organisation draft updated. <a target=\"_blank\" href=\"%s\">Preview Organisation</a>"
 msgstr ""
 
@@ -853,6 +878,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-parents.php:154
+#, php-format
 msgid "Parent updated. <a href=\"%s\">View Parent</a>"
 msgstr ""
 
@@ -862,11 +888,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-parents.php:170
+#, php-format
 msgid "Parent restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-parents.php:181
+#, php-format
 msgid "Parent published. <a href=\"%s\">View Parent</a>"
 msgstr ""
 
@@ -876,16 +904,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-parents.php:191
+#, php-format
 msgid "Parent submitted. <a target=\"_blank\" href=\"%s\">Preview Parent</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-parents.php:198
+#, php-format
 msgid "Parent scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Parent</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-parents.php:207
+#, php-format
 msgid "Parent draft updated. <a target=\"_blank\" href=\"%s\">Preview Parent</a>"
 msgstr ""
 
@@ -985,6 +1016,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-participants.php:170
+#, php-format
 msgid "Participant updated. <a href=\"%s\">View Participant</a>"
 msgstr ""
 
@@ -994,11 +1026,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-participants.php:186
+#, php-format
 msgid "Participant restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-participants.php:197
+#, php-format
 msgid "Participant published. <a href=\"%s\">View Participant</a>"
 msgstr ""
 
@@ -1008,16 +1042,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-participants.php:207
+#, php-format
 msgid "Participant submitted. <a target=\"_blank\" href=\"%s\">Preview Participant</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-participants.php:214
+#, php-format
 msgid "Participant scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Participant</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-participants.php:223
+#, php-format
 msgid "Participant draft updated. <a target=\"_blank\" href=\"%s\">Preview Participant</a>"
 msgstr ""
 
@@ -1167,6 +1204,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-partners.php:170
+#, php-format
 msgid "Partner updated. <a href=\"%s\">View Partner</a>"
 msgstr ""
 
@@ -1176,11 +1214,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-partners.php:186
+#, php-format
 msgid "Partner restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-partners.php:197
+#, php-format
 msgid "Partner published. <a href=\"%s\">View Partner</a>"
 msgstr ""
 
@@ -1190,16 +1230,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-partners.php:207
+#, php-format
 msgid "Partner submitted. <a target=\"_blank\" href=\"%s\">Preview Partner</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-partners.php:214
+#, php-format
 msgid "Partner scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Partner</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-partners.php:223
+#, php-format
 msgid "Partner draft updated. <a target=\"_blank\" href=\"%s\">Preview Partner</a>"
 msgstr ""
 
@@ -1299,6 +1342,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-speakers.php:170
+#, php-format
 msgid "Speaker updated. <a href=\"%s\">View Speaker</a>"
 msgstr ""
 
@@ -1308,11 +1352,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-speakers.php:186
+#, php-format
 msgid "Speaker restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-speakers.php:197
+#, php-format
 msgid "Speaker published. <a href=\"%s\">View Speaker</a>"
 msgstr ""
 
@@ -1322,16 +1368,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-speakers.php:207
+#, php-format
 msgid "Speaker submitted. <a target=\"_blank\" href=\"%s\">Preview Speaker</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-speakers.php:214
+#, php-format
 msgid "Speaker scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Speaker</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-speakers.php:223
+#, php-format
 msgid "Speaker draft updated. <a target=\"_blank\" href=\"%s\">Preview Speaker</a>"
 msgstr ""
 
@@ -1481,6 +1530,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-sponsors.php:186
+#, php-format
 msgid "Sponsor updated. <a href=\"%s\">View Sponsor</a>"
 msgstr ""
 
@@ -1490,11 +1540,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-sponsors.php:202
+#, php-format
 msgid "Sponsor restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-sponsors.php:213
+#, php-format
 msgid "Sponsor published. <a href=\"%s\">View Sponsor</a>"
 msgstr ""
 
@@ -1504,16 +1556,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-sponsors.php:223
+#, php-format
 msgid "Sponsor submitted. <a target=\"_blank\" href=\"%s\">Preview Sponsor</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-sponsors.php:230
+#, php-format
 msgid "Sponsor scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Sponsor</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-sponsors.php:239
+#, php-format
 msgid "Sponsor draft updated. <a target=\"_blank\" href=\"%s\">Preview Sponsor</a>"
 msgstr ""
 
@@ -1663,6 +1718,7 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-students.php:186
+#, php-format
 msgid "Student updated. <a href=\"%s\">View Student</a>"
 msgstr ""
 
@@ -1672,11 +1728,13 @@ msgstr ""
 
 #. translators: %s: The date and time of the revision.
 #: includes/cpt/class-cpt-students.php:202
+#, php-format
 msgid "Student restored to revision from %s"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-students.php:213
+#, php-format
 msgid "Student published. <a href=\"%s\">View Student</a>"
 msgstr ""
 
@@ -1686,16 +1744,19 @@ msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-students.php:223
+#, php-format
 msgid "Student submitted. <a target=\"_blank\" href=\"%s\">Preview Student</a>"
 msgstr ""
 
 #. translators: 1: The date, 2: The permalink.
 #: includes/cpt/class-cpt-students.php:230
+#, php-format
 msgid "Student scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">Preview Student</a>"
 msgstr ""
 
 #. translators: %s: The permalink.
 #: includes/cpt/class-cpt-students.php:239
+#, php-format
 msgid "Student draft updated. <a target=\"_blank\" href=\"%s\">Preview Student</a>"
 msgstr ""
 
