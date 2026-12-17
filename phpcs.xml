@@ -9,6 +9,10 @@
 	<arg name="extensions" value="php" />
 	<file>.</file>
 
+	<!-- Check for PHP cross-version compatibility. -->
+	<config name="testVersion" value="8.2-" />
+	<rule ref="PHPCompatibilityWP" />
+
 	<rule ref="WordPress">
 
 		<!-- Allow slash-delimited hooks. -->
@@ -28,11 +32,17 @@
 		<exclude name="PSR2.Classes.ClassDeclaration.CloseBraceAfterBody" />
 		<exclude name="PSR2.Methods.FunctionClosingBrace.SpacingBeforeClose" />
 
+		<!-- Allow PHP 8.6 trim characters. -->
+		<exclude name="PHPCompatibility.ParameterValues.NewTrimCharactersDefault.NotSet" />
+
 	</rule>
 
+	<!-- WordPress text domain. -->
 	<rule ref="WordPress.WP.I18n">
 		<properties>
-			<property name="text_domain" value="haystack-civicrm-utilities" />
+			<property name="text_domain" type="array">
+				<element value="haystack-civicrm-utilities" />
+			</property>
 		</properties>
 	</rule>
 
