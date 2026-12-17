@@ -6,7 +6,7 @@
  * Description:       Provides additional utilities for working with CiviCRM.
  * Plugin URI:        https://github.com/christianwach/haystack-civicrm-utilities
  * GitHub Plugin URI: https://github.com/christianwach/haystack-civicrm-utilities
- * Version:           1.0.1a
+ * Version:           1.0.1
  * Author:            Christian Wach
  * Author URI:        https://haystack.co.uk
  * License:           GPLv2 or later
@@ -35,7 +35,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // Version.
-define( 'HAYSTACK_CU_VERSION', '1.0.1a' );
+define( 'HAYSTACK_CU_VERSION', '1.0.1' );
 
 // Main plugin file.
 if ( ! defined( 'HAYSTACK_CU_FILE' ) ) {
